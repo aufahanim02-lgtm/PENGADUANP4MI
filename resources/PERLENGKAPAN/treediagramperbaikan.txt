@@ -1,0 +1,248 @@
+
+PENGADUANP4MI/
+│
+├── app/
+│   │
+│   ├── Http/
+│   │   │
+│   │   ├── Controllers/
+│   │   │   │
+│   │   │   ├── Auth/
+│   │   │   │   ├── ControllerAuthLogin.php
+│   │   │   │   ├── ControllerAuthUser.php
+│   │   │   |   └── ControllerAuthLogout.php
+│   │   │   │
+│   │   │   ├── Dashboard/
+│   │   │   │   ├── ControllerDashboardAdmin.php
+│   │   │   │   ├── ControllerDashboardPetugas.php
+│   │   │   │   └── ControllerDashboardPengadu.php
+│   │   │   │
+│   │   │   ├── Master/
+│   │   │   │   ├── ControllerUser.php
+│   │   │   │   ├── ControllerPengadu.php
+│   │   │   │   ├── ControllerKategori.php
+│   │   │   │   ├── ControllerWilayah.php
+│   │   │   │   ├── ControllerNegara.php
+│   │   │   │   └── ControllerPerusahaan.php
+│   │   │   │
+│   │   │   ├── PMI/
+│   │   │   │   ├── ControllerPmi.php
+│   │   │   │   └── ControllerPmiPengadu.php
+│   │   │   │
+│   │   │   ├── Pengaduan/
+│   │   │   │   ├── ControllerPengaduan.php
+│   │   │   │   ├── ControllerBukti.php
+│   │   │   │   └── ControllerPengaduanAdmin.php
+│   │   │   │
+│   │   │   ├── Tindaklanjut/
+│   │   │   │   ├── ControllerTindaklanjut.php
+│   │   │   │   └── ControllerTindaklanjutAdmin.php
+│   │   │   │
+│   │   │   ├── Notifikasi/
+│   │   │   │   └── ControllerNotifikasi.php
+│   │   │   │
+│   │   │   ├── Riwayat/
+│   │   │   │   └── ControllerRiwayatstatus.php
+│   │   │   │
+│   │   │   ├── Penugasan/
+│   │   │   │   └── ControllerPenugasan.php
+│   │   │   │
+│   │   │   ├── Laporan/
+│   │   │   │   └── ControllerLaporan.php
+│   │   │   │
+│   │   │   └── Logaktivitas/
+│   │   │       └── ControllerLogaktivitas.php
+│   │   │
+│   │   └── Middleware/
+│   │       └── RoleMiddleware.php
+│   │
+│   └── Models/
+│       ├── ModelUser.php
+│       ├── ModelPengadu.php
+│       ├── ModelKategori.php
+│       ├── ModelWilayah.php
+│       ├── ModelNegara.php
+│       ├── ModelPerusahaan.php
+│       ├── ModelPmi.php
+│       ├── ModelPengaduan.php
+│       ├── ModelBukti.php
+│       ├── ModelTindaklanjut.php
+│       ├── ModelNotifikasi.php
+│       ├── ModelRiwayatstatus.php
+│       ├── ModelPenugasan.php
+│       └── ModelLogaktivitas.php
+│
+├── bootstrap/
+│   └── app.php
+│
+├── config/
+│   └── auth.php
+│
+├── database/
+│   │
+│   ├── migrations/
+│   │   └── [migration final P4MI].php
+│   │
+│   └── seeders/
+│       ├── DatabaseSeeder.php
+│       ├── UserSeeder.php
+│       ├── WilayahSeeder.php
+│       ├── NegaraSeeder.php
+│       ├── PengaduSeeder.php
+│       ├── KategoriSeeder.php
+│       └── PerusahaanSeeder.php
+│
+├── public/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── storage/
+│
+├── resources/
+│   │
+│   └── views/
+│       │
+│       ├── landing/
+│       │   └── home.blade.php
+│       │
+│       ├── layouts/
+|       |   ├── admin
+│       │   │   ├── footer.blade.php
+│       │   │   ├── navbar.blade.php
+│       │   │   └── sidebar.blade.php
+|       |   ├── petugas
+│       │   │   ├── footer.blade.php
+│       │   │   ├── navbar.blade.php
+│       │   │   └── sidebar.blade.php
+|       |   ├── pengadu
+│       │   │   ├── footer.blade.php
+│       │   │   ├── navbar.blade.php
+│       │   │   └── sidebar.blade.php
+│       │   ├── appadmin.blade.php
+│       │   ├── appetugas.blade.php
+│       │   └── apppengadu.blade.php
+│       │
+│       ├── admin/
+│       │   │
+│       │   ├── dashboard/
+│       │   │   └── dashboardadmin.blade.php
+│       │   │
+│       │   ├── user/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   ├── edit.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── pengadu/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   ├── edit.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── kategori/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   ├── edit.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── wilayah/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   ├── edit.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── negara/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   ├── edit.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── perusahaan/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   ├── edit.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── pmi/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   ├── edit.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── pengaduan/
+│       │   │   ├── index.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── tindaklanjut/
+│       │   │   ├── index.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── riwayatstatus/
+│       │   │   ├── index.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── penugasan/
+│       │   │   ├── index.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── laporan/
+│       │   │   └── index.blade.php
+│       │   │
+│       │   └── logaktivitas/
+│       │       ├── index.blade.php
+│       │       └── show.blade.php
+│       │
+│       ├── petugas/
+│       │   │
+│       │   ├── dashboard.blade.php
+│       │   │
+│       │   ├── pengaduan/
+│       │   │   ├── index.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   ├── bukti/
+│       │   │   ├── index.blade.php
+│       │   │   └── show.blade.php
+│       │   │
+│       │   └── tindaklanjut/
+│       │       ├── index.blade.php
+│       │       ├── create.blade.php
+│       │       ├── edit.blade.php
+│       │       └── show.blade.php
+│       │
+│       └── pengadu/
+│           │
+│           ├── dashboard.blade.php
+│           │
+│           ├── pengaduan/
+│           │   ├── index.blade.php
+│           │   ├── create.blade.php
+│           │   ├── edit.blade.php
+│           │   └── show.blade.php
+│           │
+│           ├── pmi/
+│           │   ├── index.blade.php
+│           │   ├── create.blade.php
+│           │   └── edit.blade.php
+│           │
+│           ├── notifikasi/
+│           │   ├── index.blade.php
+│           │   └── show.blade.php
+│           │
+│           └── profil/
+│               └── edit.blade.php
+│
+├── routes/
+│   └── web.php
+│
+├── storage/
+│   └── app/
+│       └── public/
+│           └── bukti-pengaduan/
+│
+├── .env
+├── artisan
+├── composer.json
+├── composer.lock
+├── package.json
+└── vite.config.js
